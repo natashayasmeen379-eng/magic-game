@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Magic Game</title>
+<style>
+body{text-align:center;font-family:sans-serif;background:#ffe6f2;padding:30px}
+h1{color:#ff1493}
+button{background:#ff1493;color:white;border:none;padding:15px 30px;font-size:20px;border-radius:30px}
+#result{font-size:28px;margin-top:30px;font-weight:bold}
+</style>
+</head>
+<body>
+<h1>✨ Meri Magic Vibe ✨</h1>
+<p>Button dabao aur dekho tumhari vibe kya hai!</p>
+<button onclick="magic()">MAGIC BUTTON ✨</button>
+<div id="result"></div>
+<script>
+function magic(){
+var vibes=["Boss Girl 😍","Cute Girl 💖","Queen 👑","Soft Girl 🌸","Pretty Girl ✨","Dream Girl 💫","Cool Girl 😎"];
+var r=vibes[Math.floor(Math.random()*vibes.length)];
+document.getElementById("result").innerHTML=r;
+}
+</script>
+</body>
+</html>
